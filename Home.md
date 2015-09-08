@@ -6,14 +6,21 @@
 * Clone Github project somewhere in your Home (I'm always using ~/SailfishOS/projects/)
 
 > cd; mkdir -p SailfishOS/projects; cd SailfishOS/projects
+
 > git clone git@github.com/Armadill0/harbour-tasklist.git
+
+* provide git information
+
+> git config user.name \<your_git_username\>
+
+> git config user.email \<your_git_emailadress\>
 
 * initialize and install submodules
 
 > cd harbour-tasklist
 > git submodule init; git submodule update
 
-* provide lupdate and lrelease commands to get language generators (gen-ts.sh and gen-qm.sh) working
+* provide lupdate and lrelease commands (e.g. by installing qt-devel) to get language generators (gen-ts.sh and gen-qm.sh) working
 
 * make generators executable
 
