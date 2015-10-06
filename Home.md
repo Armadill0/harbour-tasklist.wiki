@@ -30,7 +30,7 @@
 
 > ./gen-qm.sh
 
-* provide Dropbox App credentials to each SDK project additional qmake arguments (**don't remove the quotations or it won't work!**)
+* provide Dropbox App credentials (empty values could possibly work, too) to each SDK project additional qmake arguments (**don't remove the quotations or it won't work!**)
 
 > "TASKLIST_DROPBOX_APPKEY=\<db_appkey\>" "TASKLIST_DROPBOX_SHAREDSECRET=\<db_sharedsecret\>"
 
